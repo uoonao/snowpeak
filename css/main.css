@@ -1,0 +1,403 @@
+@charset "UTF-8";
+
+body {
+  font-family: 'Pretendard', "맑은 고딕", sans-serif; 
+}
+.inner {
+  width: 1450px;
+  margin: auto;
+  padding: 0 4vw;
+}
+
+/* header */
+.top_menu_box {
+  height: 66px;
+} 
+header {
+  height: 80px;
+}
+
+.top_menu_box .inner, header .inner { 
+  height: 100%; 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.top_menu_box .inner {
+  align-items: flex-end; 
+}
+
+.top_menu li {
+  display: inline-block;
+  font-size: 14px;
+  color:#111;
+  margin-left: 24px;
+}
+
+nav > ul > li {
+  display: inline-block;
+  margin-right: 37px;
+}
+nav > ul > li > a {
+  font-size: 14px;
+  font-weight: 700; 
+  display: block;
+  line-height: 75px;
+}
+nav > ul > li:nth-child(n+7) > a {
+  font-weight:300
+}
+nav > ul > li > a:after {
+  display: block;
+  content: "";
+  width: 0;
+  height: 2px;
+  background: #111;
+  transition: 0.3s;
+}
+nav > ul > li > a:hover:after {
+  width: 100%;
+}
+
+.search_in { 
+  background: #f4f4f4;  
+  width: 317px;
+  height: 35px;
+  padding: 0 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.search input {
+  width: 250px;
+  font-size: 16px;
+  background: transparent;
+  border: 0;
+  outline: none;
+}
+.search img {
+  width: 17px;
+  height: 17px;
+}
+
+
+/* visual */
+#visual {
+  height: calc(100vh - 146px);
+  min-width: 1450px;
+}
+#visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* section */
+section {
+  margin: 120px auto 0;
+}
+.tit_box {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.tit_box span {
+  font-size: 22px;
+  display: block;
+  padding-bottom: 12px;
+  color: #202020;
+  letter-spacing: -0.7px;
+}
+.tit_box strong { 
+  font-size: 36px;
+  color: #111;
+  letter-spacing: -0.7px;
+}
+
+.tit_btns button {
+  padding:11px 16px;
+  background: #fff;
+  border:1px solid #8c8c8c;
+  border-radius: 100px;
+  margin: 0 4px; color: #111;
+  letter-spacing: -0.7px;
+  font-size: 17px;
+  line-height: 1.5;
+}
+.tit_btns button.active, 
+.tit_btns button:hover { 
+  background: #000;
+  color: #fff;
+}
+
+.cont ul { 
+  display: flex;
+  gap:30px;
+}
+.cont li {
+  width: 25%;
+}
+
+.cont img {
+  width: 100%;
+}
+.cont strong { 
+  display: block;
+  font-weight: 400;
+  padding: 20px 0;
+  color:#111;
+  width: 300px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.cont span {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+
+.summer .tit {
+  margin-bottom: 30px;
+}
+.summer .cont {
+  display: flex;
+  gap:20px;
+}
+.summer figure {
+  width: 571px;
+}
+.summer ul { 
+  flex:1;
+  align-items: flex-start;
+  display: grid; 
+  gap: 20px;
+  grid-template-columns:repeat(3, 1fr);
+}
+.summer li {
+  width: 100%;
+}
+.summer li img {
+  width: 100%;
+}
+.summer .cont strong {
+  width: 220px;
+}
+
+/* video */
+.video_container {
+  height: 750px;
+  position: relative;
+}
+.video_container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+
+/* banner */
+.banner .inner {
+  padding: 0 0;
+}
+.banner img {
+  width: 100%;
+}
+.banner .tit_box {
+  margin-bottom: 45px;
+  margin-top: 40px;
+}
+.banner .tit_box span {
+  padding-top: 25px;
+}
+
+.more {
+  width: 160px;
+  height: 52px;
+  border: 1px solid black;
+  margin: 24px auto 0;
+}
+.more a {
+  display: block;
+  line-height: 52px;
+  font-size: 14px;
+}
+.more a::after {
+  display: inline-block;
+  content: '';
+  width: 0px;
+  height: 0px;
+  border-width: 4px 0 4px 6px;
+  border-style: solid;
+  border-color: transparent  transparent transparent black;
+  margin-left: 40px;
+}
+.more a:hover {
+  background: black;
+  color: white;
+  transition: 0.5s;
+}
+.more a:hover:after {
+  border-left-color: white;
+  transition: 0.5s;
+}
+
+/* line_banner */
+.line_banner .inner {
+  padding: 0 0;
+}
+.line_banner img {
+  width: 100%;
+}
+.line_first {
+  margin-bottom: 20px;
+}
+
+/* influencer */
+.influencer .cont li {
+  width: 20%;
+}
+.influencer .id {
+  margin: 22px 0 12px;
+  font-weight: 600;
+}
+.influencer .sub {
+  font-size: 14px;
+  color: #646464;
+  line-height: 1.4;
+
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+.prd_box{
+  margin-top: 30px;
+  padding: 15px 0;
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+  transition: .5s;
+}
+.prd_box figure {
+  display: inline-block;
+  width: 54px;
+  vertical-align: top;
+}
+.prd_box .prd_text{
+  display: inline-block;
+  width: calc(100% - 68px);
+  padding-left: 10px;
+  vertical-align: top;
+}
+.goods_title {
+  font-size: 13px;
+}
+.goods_price {
+  font-size: 12px;
+  font-weight: 600;
+  margin-top: 16px;
+}
+.influencer li:hover .prd_box {
+  border-top: 1px solid #222;
+  border-bottom: 1px solid #222;
+}
+
+/* instagrm */
+.instagram .cont div {
+  display: flex;
+  gap: 5px;
+}
+.instagram a {
+  display: block;
+  flex: 1;
+  height: 330px;
+  border: 1px solid #ccc;
+}
+.instagram a img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* footer */
+footer{
+  background: #222;
+  margin-top: 200px;
+  padding: 45px 0 65px;
+}
+footer .inner {
+  color: #fff;
+  width: 1920px;
+  max-width: 1920px;
+  margin: 0 auto;
+}
+footer .left {
+  display: inline-block;
+  vertical-align: top;
+}
+footer .left ul {
+  font-size: 12px;
+  line-height: 1.5;
+}
+footer .left li {
+  display: inline-block;
+  vertical-align: top;
+  margin-right: 37px;
+}
+footer .content {
+  margin-top: 40px;
+}
+footer .content > p {
+  line-height: 1.2;
+  color: #fff;
+  font-size: 13px;
+  padding-bottom: 10px;
+}
+footer .content span {
+  color: #c8c8c8;
+  font-size: 13px ;
+  display: inline-block;
+  margin: 0 20px 10px 0;
+  line-height: 1.2;
+}
+footer .content em {
+  display: block;
+  font-size: 13px;
+  color: #fff;
+  margin-top: 22px;
+}
+footer .right {
+  float: right;
+}
+footer .right .cs .cs_center {
+  font-size: 15px;
+  color: #bfbfbf;
+  text-align: left;
+}
+footer .right .cs .cs_number {
+  font-size: 39px;
+  color: #fff;
+  line-height: normal;
+  font-weight: 600;
+}
+footer .right .cs .cs_text {
+  font-size: 13px;
+  color: #fff;
+  line-height: 22px;
+  margin-top: 15px;
+}
+footer .sns {
+  margin-top: 30px;
+}
+footer .sns ul {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+footer .sns ul li {
+  margin-right: 0;
+}
